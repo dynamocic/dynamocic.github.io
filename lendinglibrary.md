@@ -2,6 +2,7 @@
 
 layout: default
 title: Lending Library - Bikepacking, saddles, camping
+nav_order: 4
 ---
 
 ## Welcome to our lending library!

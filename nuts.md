@@ -2,6 +2,7 @@
 
 layout: default
 title: Nae Nuts
+nav_order: 3
 ---
 
 

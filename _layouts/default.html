@@ -28,15 +28,7 @@
         {% endcapture %}
         {{ user_text | markdownify }}
         
-        <ul id="header_navigation">
-            {% for item in site.data.header_navigation.links %}
-                {% if item.url == page.url %}
-                    <li class="active">{{ item.title }}</li>
-                {% else %}
-                    <li><a href="{{ item.url }}">{{ item.title }}</a></li>
-                {% endif %}
-            {% endfor %}
-        </ul>
+        {% include navigation.html %}
 
         {% include paypal_donate.html %}
 
