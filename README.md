@@ -4,9 +4,7 @@
 
 - `index.markdown` defines the layout of the main landing page. This includes inserting information from other files into the rendered webpage. So the header image comes from `media/tube.jpg` and the opening hours come from `_includes/hours.md` for example. 
 
-- `_data/header_navigation.yml` defines which pages can be accessed in the header menu. In this file, the title (e.g. Events) is the name that you click on the website. The url is the url extension from the website corresponding to the page. For `events.md` the resulting url extension is `events.html` for example.
-
-There are currently four main pages:
+There are currently four other main pages:
 - `events.md` for events
 - `support.md` for the Friends of Dynamo details
 - `nuts.md` for the nut allergy alert 
@@ -18,7 +16,7 @@ Files with a `.md` extension are markdown files. Markdown is a language that all
 
 Within the `.md` files, the top specifies a title - for example `lendinglibrary.md` has the title Lending Library. This is the title of the page which you will see when you hover over the website tab in your browser. It is **not** the title of the page which appears in the header menu.
 
-Titles for the header menu are specified in `_data/header_navigation.yml` instead. 
+Pages in the root directory by default are added to the header navigation menu. You can change the text that appears here by setting `nav_title: ...` in the frontmatter of the file. The order that they appear in is changed by setting `nav_order: [0-...]`. They can be excluded from the navigation by setting `nav_exclude: true`.
 
 ## How to update text on a webpage
 

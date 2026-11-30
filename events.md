@@ -1,7 +1,8 @@
 ---
 
 layout: default
-title: Events 
+title: Events
+nav_order: 1
 ---
 
 ## DIY BIKE REPAIR SESSIONS 

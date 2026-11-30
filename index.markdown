@@ -2,6 +2,7 @@
 
 layout: default
 title: Home
+nav_order: 0
 ---
 
 ![Sylwia covered in inner tubes](/media/tube.jpg){:.hero}

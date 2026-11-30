@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Support
+nav_order: 2
 ---
 
 ## Friends of Dynamo
